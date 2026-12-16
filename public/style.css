@@ -1,0 +1,86 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 90px 20px;
+    animation: fadeIn 1s ease-in;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* Registration Card */
+.registration-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.registration-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Input Fields */
+.form-control, .form-select {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Button */
+.btn-primary {
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.03);
+}
+
+/* Features */
+.features {
+    background-color: white;
+}
+
+.feature-box {
+    padding: 30px;
+    background-color: #f4f6f9;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-8px);
+    background-color: #e0eaff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
